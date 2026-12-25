@@ -33,35 +33,6 @@ Desenvolvedora com foco em programação, desenvolvimento web e modelagem de ban
 
 ---
 
-### Projetos em Destaque
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/carloshbrasil/SilviPro">SilviPro</a></h4>
-      <p>Modelagem e implementação de banco de dados relacional para acompanhamento de sistemas silvipastoris, com normalização em 3FN, triggers, controle de permissões (RBAC) e políticas de segurança (RLS).</p>
-      <p>
-        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/PL%2FpgSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PL/pgSQL" />
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/Bren0-lz/ia-chat-linguagens">IAChat</a></h4>
-      <p>Tutor de inglês no Telegram com fluxo automatizado, validações determinísticas, painel administrativo web e persistência de progresso em banco relacional.</p>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
 ### Contato
 
 <p>
