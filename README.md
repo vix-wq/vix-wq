@@ -1,12 +1,6 @@
-<div align="center">
-  <img src="assets/header.svg" alt="Banner Vitória" width="100%" />
-</div>
+## Olá, eu sou a Vitória
 
-<br />
-
-### Sobre mim
-
-Sou a **Vitória**, desenvolvedora com foco em programação, desenvolvimento web e modelagem de bancos de dados relacionais. Por aqui compartilho meus estudos, projetos acadêmicos e colaborações em software.
+Desenvolvedora com foco em programação, desenvolvimento web e modelagem de bancos de dados relacionais. Por aqui compartilho meus estudos, projetos acadêmicos e colaborações em software.
 
 ---
 
@@ -48,7 +42,7 @@ Sou a **Vitória**, desenvolvedora com foco em programação, desenvolvimento we
       <p>Modelagem e implementação de banco de dados relacional para acompanhamento de sistemas silvipastoris, com normalização em 3FN, triggers, controle de permissões (RBAC) e políticas de segurança (RLS).</p>
       <p>
         <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/PL%2FpgSQL-336791?style=flat-square" alt="PL/pgSQL" />
+        <img src="https://img.shields.io/badge/PL%2FpgSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PL/pgSQL" />
         <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
       </p>
     </td>
